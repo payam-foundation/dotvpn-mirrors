@@ -17,3 +17,7 @@ https://payam-dotvpn.s3.eu-west-1.amazonaws.com/mirrors/serverlist.txt
 ```
 
 Do not commit secrets. Only the signed list body belongs here.
+
+## Versioning
+
+This repository is a publish sink for sealed fleet blobs. It has no release-please tags; control updates `main` via the hub publish path. Protect `main` against force-push and deletion; the publish token must retain Contents write.
